@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML 기본 프레임 (iframe)</title>
+    <style>
+        body {
+            display: flex;
+            height: 100vh;
+            margin: 0;
+        }
+        iframe {
+            border: none;
+        }
+        .menu {
+            width: 30%;
+        }
+        .content {
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+    <iframe class="menu" src="menu.html" title="메뉴"></iframe>
+    <iframe class="content" src="content.html" title="내용"></iframe>
+</body>
+</html>
